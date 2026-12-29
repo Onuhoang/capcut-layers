@@ -1,0 +1,8 @@
+{
+  "name": "capcut-layers",
+  "version": "0.1.0",
+  "description": "Turn a finished or AI-made video edit into a CapCut project you can still edit: separate clips, text, captions, music and sound.",
+  "author": { "name": "Onuhoang", "url": "https://github.com/Onuhoang" },
+  "license": "MIT",
+  "keywords": ["capcut", "video-editing", "captions", "subtitles", "short-form"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "capcut-layers",
+  "description": "CapCut Layers: editable CapCut projects from Claude.",
+  "owner": {
+    "name": "Onuhoang"
+  },
+  "plugins": [
+    {
+      "name": "capcut-layers",
+      "source": "./",
+      "description": "Turn a finished or AI-made video edit into an editable CapCut project."
+    }
+  ]
+}
